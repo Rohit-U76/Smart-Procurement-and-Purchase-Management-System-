@@ -1,0 +1,8 @@
+{
+  "name": "Meridian Procure",
+  "description": "Smart procurement and purchase management system for purchase requisitions, purchase orders, vendor evaluation, three-way matching, and budget governance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

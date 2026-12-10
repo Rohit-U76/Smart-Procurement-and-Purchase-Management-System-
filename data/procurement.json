@@ -1,0 +1,506 @@
+{
+  "version": 2,
+  "currency": "INR",
+  "requisitions": [
+    {
+      "id": "pr-1001",
+      "prNumber": "PR-2026-0841",
+      "title": "CNC Spindle Calibration & Sensor Kit",
+      "department": "Manufacturing Ops",
+      "costCenter": "CC-2200",
+      "requesterName": "Meera Iyer",
+      "requesterEmail": "m.iyer@meridian.in",
+      "preferredVendorId": "vnd-101",
+      "preferredVendorName": "Kestrel Precision Hardware",
+      "priority": "Critical",
+      "status": "Pending Approval",
+      "neededBy": "2026-12-14",
+      "createdAt": "2026-12-01T09:15:00Z",
+      "updatedAt": "2026-12-01T09:15:00Z",
+      "justification": "Line 3 assembly spindle vibration exceeded tolerance during Q4 QA audit; replacement sensors prevent unplanned downtime.",
+      "items": [
+        {
+          "id": "li-1",
+          "sku": "KPH-904-S",
+          "description": "Tri-axial Piezo Vibration Sensor Module",
+          "category": "Industrial & MRO",
+          "quantity": 12,
+          "unit": "Unit",
+          "unitPrice": 108000
+        },
+        {
+          "id": "li-2",
+          "sku": "KPH-CAL-02",
+          "description": "ISO-17025 Laser Calibration Kit",
+          "category": "Industrial & MRO",
+          "quantity": 2,
+          "unit": "Kit",
+          "unitPrice": 290000
+        }
+      ],
+      "totalAmount": 1876000
+    },
+    {
+      "id": "pr-1002",
+      "prNumber": "PR-2026-0842",
+      "title": "Q1 Zero-Trust Edge Firewall Appliances",
+      "department": "IT & Security",
+      "costCenter": "CC-3100",
+      "requesterName": "Arjun Verma",
+      "requesterEmail": "a.verma@meridian.in",
+      "preferredVendorId": "vnd-102",
+      "preferredVendorName": "Northstar Cloud Systems",
+      "priority": "Urgent",
+      "status": "Approved",
+      "neededBy": "2026-12-18",
+      "createdAt": "2026-11-29T14:40:00Z",
+      "updatedAt": "2026-12-02T10:05:00Z",
+      "justification": "Replacing end-of-support perimeter appliances across Pune and Bengaluru campuses before compliance renewal.",
+      "items": [
+        {
+          "id": "li-3",
+          "sku": "NSC-FW-400G",
+          "description": "Dual-PSU 10G Rackmount Security Gateway",
+          "category": "IT & Infrastructure",
+          "quantity": 4,
+          "unit": "Appliance",
+          "unitPrice": 410000
+        },
+        {
+          "id": "li-4",
+          "sku": "NSC-SUP-36M",
+          "description": "36-Month Enterprise Threat Feed & Hardware Warranty",
+          "category": "IT & Infrastructure",
+          "quantity": 4,
+          "unit": "License",
+          "unitPrice": 118000
+        }
+      ],
+      "totalAmount": 2112000,
+      "approverNote": "Approved under Q4 security modernization budget."
+    },
+    {
+      "id": "pr-1003",
+      "prNumber": "PR-2026-0843",
+      "title": "Thermal Imaging & Benchtop Oscilloscope Pack",
+      "department": "Engineering & R&D",
+      "costCenter": "CC-4100",
+      "requesterName": "Siddharth Rao",
+      "requesterEmail": "s.rao@meridian.in",
+      "preferredVendorId": "vnd-104",
+      "preferredVendorName": "Vektor Lab Instruments",
+      "priority": "Standard",
+      "status": "Pending Approval",
+      "neededBy": "2026-12-28",
+      "createdAt": "2026-12-02T11:20:00Z",
+      "updatedAt": "2026-12-02T11:20:00Z",
+      "justification": "Required for EVT board thermal validation on the Series-B power controller revision.",
+      "items": [
+        {
+          "id": "li-5",
+          "sku": "VKL-OSC-4CH",
+          "description": "1 GHz 4-Channel Mixed-Signal Oscilloscope",
+          "category": "R&D Equipment",
+          "quantity": 2,
+          "unit": "Unit",
+          "unitPrice": 580000
+        },
+        {
+          "id": "li-6",
+          "sku": "VKL-THM-640",
+          "description": "640x480 Radiometric Benchtop Thermal Camera",
+          "category": "R&D Equipment",
+          "quantity": 1,
+          "unit": "Unit",
+          "unitPrice": 455000
+        }
+      ],
+      "totalAmount": 1615000
+    },
+    {
+      "id": "pr-1004",
+      "prNumber": "PR-2026-0836",
+      "title": "ESD-Safe Corrugated Shipping Cartons (Q4 Restock)",
+      "department": "Facilities & Logistics",
+      "costCenter": "CC-1400",
+      "requesterName": "Kavita Nair",
+      "requesterEmail": "k.nair@meridian.in",
+      "preferredVendorId": "vnd-103",
+      "preferredVendorName": "Alder & Finch Packaging",
+      "priority": "Standard",
+      "status": "Converted to PO",
+      "neededBy": "2026-12-10",
+      "createdAt": "2026-11-24T08:45:00Z",
+      "updatedAt": "2026-11-26T15:30:00Z",
+      "justification": "Replenishing warehouse static-dissipative transit cartons ahead of year-end dispatches.",
+      "items": [
+        {
+          "id": "li-7",
+          "sku": "AFP-ESD-1812",
+          "description": "Conductive Corrugated Mailer 18x12x8 in (Pack of 50)",
+          "category": "Logistics & Freight",
+          "quantity": 40,
+          "unit": "Pack",
+          "unitPrice": 18000
+        }
+      ],
+      "totalAmount": 720000,
+      "linkedPoId": "po-2001",
+      "linkedPoNumber": "PO-2026-0418"
+    }
+  ],
+  "purchaseOrders": [
+    {
+      "id": "po-2001",
+      "poNumber": "PO-2026-0418",
+      "requisitionId": "pr-1004",
+      "requisitionNumber": "PR-2026-0836",
+      "vendorId": "vnd-103",
+      "vendorName": "Alder & Finch Packaging",
+      "department": "Facilities & Logistics",
+      "costCenter": "CC-1400",
+      "paymentTerms": "Net 30",
+      "currency": "INR",
+      "status": "Partially Received",
+      "matchStatus": "Partial Match",
+      "issuedDate": "2026-11-26",
+      "expectedDelivery": "2026-12-07",
+      "shippingAddress": "Dock 4, Plot 42 Chakan Industrial Area Phase II, Pune 410501",
+      "items": [
+        {
+          "id": "po-li-1",
+          "sku": "AFP-ESD-1812",
+          "description": "Conductive Corrugated Mailer 18x12x8 in (Pack of 50)",
+          "category": "Logistics & Freight",
+          "quantity": 40,
+          "unit": "Pack",
+          "unitPrice": 18000,
+          "receivedQuantity": 25
+        }
+      ],
+      "subtotal": 720000,
+      "taxAmount": 129600,
+      "totalAmount": 849600,
+      "invoicedAmount": 531000,
+      "invoiceReference": "INV-AF-8831",
+      "notes": "Pallet 1 of 2 received; remaining 15 packs in transit via surface freight."
+    },
+    {
+      "id": "po-2002",
+      "poNumber": "PO-2026-0415",
+      "vendorId": "vnd-101",
+      "vendorName": "Kestrel Precision Hardware",
+      "department": "Manufacturing Ops",
+      "costCenter": "CC-2200",
+      "paymentTerms": "Net 30",
+      "currency": "INR",
+      "status": "Invoiced",
+      "matchStatus": "3-Way Matched",
+      "issuedDate": "2026-11-18",
+      "expectedDelivery": "2026-11-25",
+      "shippingAddress": "Receiving Bay B, Plot 42 Chakan Industrial Area Phase II, Pune 410501",
+      "items": [
+        {
+          "id": "po-li-2",
+          "sku": "KPH-TORQ-50",
+          "description": "Digital Torque Wrench 5-100 Nm",
+          "category": "Industrial & MRO",
+          "quantity": 10,
+          "unit": "Unit",
+          "unitPrice": 54000,
+          "receivedQuantity": 10
+        },
+        {
+          "id": "po-li-3",
+          "sku": "KPH-FAST-316",
+          "description": "A4-80 Stainless Socket Cap Kit (500 pc)",
+          "category": "Industrial & MRO",
+          "quantity": 20,
+          "unit": "Box",
+          "unitPrice": 12200,
+          "receivedQuantity": 20
+        }
+      ],
+      "subtotal": 784000,
+      "taxAmount": 141120,
+      "totalAmount": 925120,
+      "invoicedAmount": 925120,
+      "invoiceReference": "INV-KPH-19042",
+      "notes": "3-way match verified against GRN-415 and GST tax invoice."
+    },
+    {
+      "id": "po-2003",
+      "poNumber": "PO-2026-0419",
+      "vendorId": "vnd-102",
+      "vendorName": "Northstar Cloud Systems",
+      "department": "IT & Security",
+      "costCenter": "CC-3100",
+      "paymentTerms": "Net 45",
+      "currency": "INR",
+      "status": "Issued",
+      "matchStatus": "Pending Receipt",
+      "issuedDate": "2026-12-01",
+      "expectedDelivery": "2026-12-06",
+      "shippingAddress": "Meridian Tech Park Tower B, Outer Ring Road, Bengaluru 560103",
+      "items": [
+        {
+          "id": "po-li-4",
+          "sku": "NSC-KVM-16",
+          "description": "IP-KVM Enterprise Rack Console 16-Port",
+          "category": "IT & Infrastructure",
+          "quantity": 3,
+          "unit": "Unit",
+          "unitPrice": 182000,
+          "receivedQuantity": 0
+        }
+      ],
+      "subtotal": 546000,
+      "taxAmount": 98280,
+      "totalAmount": 644280,
+      "invoicedAmount": 0,
+      "notes": "Awaiting courier docket confirmation."
+    },
+    {
+      "id": "po-2004",
+      "poNumber": "PO-2026-0412",
+      "vendorId": "vnd-105",
+      "vendorName": "Halcyon Workplace Supply",
+      "department": "Facilities & Logistics",
+      "costCenter": "CC-1400",
+      "paymentTerms": "Net 15",
+      "currency": "INR",
+      "status": "Received",
+      "matchStatus": "Discrepancy",
+      "issuedDate": "2026-11-12",
+      "expectedDelivery": "2026-11-19",
+      "shippingAddress": "Meridian Tech Park Tower B, Outer Ring Road, Bengaluru 560103",
+      "items": [
+        {
+          "id": "po-li-5",
+          "sku": "HAL-ERG-88",
+          "description": "Dual-Motor Sit-Stand Lab Workstation Frame",
+          "category": "Facilities & Office",
+          "quantity": 12,
+          "unit": "Unit",
+          "unitPrice": 48500,
+          "receivedQuantity": 12
+        }
+      ],
+      "subtotal": 582000,
+      "taxAmount": 104760,
+      "totalAmount": 686760,
+      "invoicedAmount": 724760,
+      "invoiceReference": "INV-HAL-4410",
+      "notes": "Invoice includes ₹38,000 unapproved white-glove freight surcharge; held for AP review."
+    }
+  ],
+  "vendors": [
+    {
+      "id": "vnd-101",
+      "code": "VND-1042",
+      "name": "Kestrel Precision Hardware",
+      "category": "Industrial & MRO",
+      "contactName": "Rohan Kulkarni",
+      "contactEmail": "orders@kestrelprecision.in",
+      "paymentTerms": "Net 30",
+      "leadTimeDays": 5,
+      "onTimeRate": 97.4,
+      "qualityScore": 98.2,
+      "activeContracts": 2,
+      "ytdSpend": 15480000,
+      "status": "Preferred",
+      "country": "India (Pune)"
+    },
+    {
+      "id": "vnd-102",
+      "code": "VND-1089",
+      "name": "Northstar Cloud Systems",
+      "category": "IT & Infrastructure",
+      "contactName": "Priya Nair",
+      "contactEmail": "enterprise@northstarcloud.in",
+      "paymentTerms": "Net 45",
+      "leadTimeDays": 2,
+      "onTimeRate": 99.1,
+      "qualityScore": 96.8,
+      "activeContracts": 2,
+      "ytdSpend": 20730000,
+      "status": "Preferred",
+      "country": "India (Bengaluru)"
+    },
+    {
+      "id": "vnd-103",
+      "code": "VND-1124",
+      "name": "Alder & Finch Packaging",
+      "category": "Logistics & Freight",
+      "contactName": "Ananya Deshmukh",
+      "contactEmail": "supply@alderfinch.in",
+      "paymentTerms": "Net 30",
+      "leadTimeDays": 7,
+      "onTimeRate": 91.5,
+      "qualityScore": 93,
+      "activeContracts": 1,
+      "ytdSpend": 6420000,
+      "status": "Approved",
+      "country": "India (Mumbai)"
+    },
+    {
+      "id": "vnd-104",
+      "code": "VND-1156",
+      "name": "Vektor Lab Instruments",
+      "category": "R&D Equipment",
+      "contactName": "Henrik Lindqvist",
+      "contactEmail": "sales@vektorlab.de",
+      "paymentTerms": "Net 60",
+      "leadTimeDays": 14,
+      "onTimeRate": 88.2,
+      "qualityScore": 97.5,
+      "activeContracts": 1,
+      "ytdSpend": 11160000,
+      "status": "Approved",
+      "country": "Germany"
+    },
+    {
+      "id": "vnd-105",
+      "code": "VND-1190",
+      "name": "Halcyon Workplace Supply",
+      "category": "Facilities & Office",
+      "contactName": "Vikram Mehta",
+      "contactEmail": "b2b@halcyonsupply.in",
+      "paymentTerms": "Net 15",
+      "leadTimeDays": 4,
+      "onTimeRate": 94.8,
+      "qualityScore": 91.4,
+      "activeContracts": 1,
+      "ytdSpend": 3460000,
+      "status": "Under Review",
+      "country": "India (Gurugram)"
+    }
+  ],
+  "contracts": [
+    {
+      "id": "cnt-301",
+      "contractNumber": "MSA-2026-014",
+      "title": "Annual CNC Spindles, Sensors & MRO Rate Card",
+      "vendorId": "vnd-101",
+      "vendorName": "Kestrel Precision Hardware",
+      "category": "Industrial & MRO",
+      "annualValue": 18500000,
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "autoRenew": true,
+      "slaUptimeOrDelivery": "97% on-time dispatch within 5 business days",
+      "paymentTerms": "Net 30",
+      "status": "Expiring Soon"
+    },
+    {
+      "id": "cnt-302",
+      "contractNumber": "MSA-2026-021",
+      "title": "Enterprise Network Security & Rack Hardware SLA",
+      "vendorId": "vnd-102",
+      "vendorName": "Northstar Cloud Systems",
+      "category": "IT & Infrastructure",
+      "annualValue": 24000000,
+      "startDate": "2026-04-01",
+      "endDate": "2027-03-31",
+      "autoRenew": true,
+      "slaUptimeOrDelivery": "4-hour critical hardware replacement SLA",
+      "paymentTerms": "Net 45",
+      "status": "Active"
+    },
+    {
+      "id": "cnt-303",
+      "contractNumber": "MSA-2026-008",
+      "title": "ESD-Safe Corrugated Packaging Supply Agreement",
+      "vendorId": "vnd-103",
+      "vendorName": "Alder & Finch Packaging",
+      "category": "Logistics & Freight",
+      "annualValue": 7500000,
+      "startDate": "2026-02-15",
+      "endDate": "2027-02-14",
+      "autoRenew": false,
+      "slaUptimeOrDelivery": "Zero moisture-damage warranty & 7-day fulfillment",
+      "paymentTerms": "Net 30",
+      "status": "Active"
+    }
+  ],
+  "budgets": [
+    {
+      "id": "bud-eng",
+      "department": "Engineering & R&D",
+      "costCenter": "CC-4100",
+      "owner": "Siddharth Rao",
+      "allocatedAnnual": 54000000,
+      "committedSpend": 18020000,
+      "invoicedSpend": 13640000
+    },
+    {
+      "id": "bud-ops",
+      "department": "Manufacturing Ops",
+      "costCenter": "CC-2200",
+      "owner": "Meera Iyer",
+      "allocatedAnnual": 43500000,
+      "committedSpend": 16530000,
+      "invoicedSpend": 12450000
+    },
+    {
+      "id": "bud-it",
+      "department": "IT & Security",
+      "costCenter": "CC-3100",
+      "owner": "Arjun Verma",
+      "allocatedAnnual": 34500000,
+      "committedSpend": 13780000,
+      "invoicedSpend": 11720000
+    },
+    {
+      "id": "bud-fac",
+      "department": "Facilities & Logistics",
+      "costCenter": "CC-1400",
+      "owner": "Kavita Nair",
+      "allocatedAnnual": 23500000,
+      "committedSpend": 7510000,
+      "invoicedSpend": 5970000
+    }
+  ],
+  "activities": [
+    {
+      "id": "act-1796328590943",
+      "timestamp": "2026-12-03T20:09:50.943Z",
+      "actor": "Rohit",
+      "action": "Registered workspace account (Approver)",
+      "target": "Engineering & R&D",
+      "category": "auth"
+    },
+    {
+      "id": "act-1",
+      "timestamp": "2026-12-03T10:12:00Z",
+      "actor": "Procurement Finance",
+      "action": "Flagged ₹38,000 freight variance on invoice",
+      "target": "PO-2026-0412",
+      "category": "invoice"
+    },
+    {
+      "id": "act-2",
+      "timestamp": "2026-12-02T11:20:00Z",
+      "actor": "Siddharth Rao",
+      "action": "Submitted purchase requisition for lab equipment",
+      "target": "PR-2026-0843",
+      "category": "requisition"
+    },
+    {
+      "id": "act-3",
+      "timestamp": "2026-12-02T10:05:00Z",
+      "actor": "Approver Desk",
+      "action": "Approved requisition for edge security appliances",
+      "target": "PR-2026-0842",
+      "category": "requisition"
+    },
+    {
+      "id": "act-4",
+      "timestamp": "2026-12-01T16:40:00Z",
+      "actor": "Arjun Verma",
+      "action": "Issued purchase order to Northstar Cloud Systems",
+      "target": "PO-2026-0419",
+      "category": "po"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "jti": "f13328dc-5f61-43c3-87cb-9640a65adc24",
+    "userId": "usr-1796330110857",
+    "email": "xyz@gmail.com",
+    "role": "Approver",
+    "createdAt": "2026-12-03T20:35:10.913Z",
+    "expiresAt": "2026-12-04T08:35:10.000Z",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+    "revoked": false
+  },
+  {
+    "jti": "50199fb4-93dd-40fa-817e-f4155e0917af",
+    "userId": "usr-1796328590858",
+    "email": "rohitumdale@gmail.com",
+    "role": "Buyer",
+    "createdAt": "2026-12-03T20:33:57.530Z",
+    "expiresAt": "2026-12-04T08:33:57.000Z",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+    "revoked": false
+  },
+  {
+    "jti": "e011d48c-3f21-45ef-8fd9-882a6a83faca",
+    "userId": "usr-1796328590858",
+    "email": "rohitumdale@gmail.com",
+    "role": "Buyer",
+    "createdAt": "2026-12-03T20:33:05.644Z",
+    "expiresAt": "2026-12-04T08:33:05.000Z",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+    "revoked": false
+  }
+]
